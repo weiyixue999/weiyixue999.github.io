@@ -17,7 +17,7 @@ redirect_from:
 <p>My research lies at the intersection of <strong>3D vision and generative modeling</strong>. I am interested in unified 3D generation and reconstruction, 3D-aware video generation, and world models.</p>
 <div class="contact-links"><a href="mailto:{{ site.author.email }}">Email</a><a href="https://github.com/weiyixue999">GitHub</a><a href="https://huggingface.co/WEIYIXUE">Hugging Face</a></div>
 </div>
-<figure class="portrait"><img src="{{ '/images/2.jpg' | relative_url }}" alt="Weiyi Xue" width="280" height="330" fetchpriority="high"><figcaption>Shot @ Shangri-La</figcaption></figure>
+<figure class="portrait"><img src="{{ '/images/2.jpg' | relative_url }}" alt="Weiyi Xue" width="280" height="330" fetchpriority="high"><figcaption>Shot @ Shangri-La, Yunnan</figcaption></figure>
 </section>
 
 <section id="research" class="section" aria-labelledby="research-title">
