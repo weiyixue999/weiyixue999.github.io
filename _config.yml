@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : ""
+title                    : "Weiyi Xue"
 title_separator          : "-"
 name                     : &name "Weiyi Xue"
-description              : &description "personal description"
+description              : &description "Weiyi Xue — 3D vision and generative modeling, HKUST"
 url                      : https://weiyixue999.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "" #"academicpages/academicpages.github.io"
@@ -26,8 +26,8 @@ author:
   name             : "Weiyi Xue"
   pronouns         : # example: "she/her"  
   bio              : " "
-  location         : "Shanghai, China"
-  employer         : "Tongji University"
+  location         : "Hong Kong"
+  employer         : "HKUST"
   email            : "xwy@tongji.edu.cn" 
 
   # Academic websites

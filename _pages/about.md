@@ -1,122 +1,47 @@
 ---
+layout: profile
 permalink: /
-title: "Weiyi Xue's Homepage"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+title: "Weiyi Xue"
+excerpt: "PhD student at HKUST working on 3D vision and generative modeling."
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
+<section class="hero" id="about" aria-labelledby="name">
+<div class="hero-copy">
+<p class="eyebrow">3D VISION &amp; GENERATIVE MODELING</p>
+<h1 id="name">Weiyi Xue</h1>
+<p class="affiliation">PhD student · The Hong Kong University of Science and Technology</p>
+<p>I am a first-year PhD student in the <a href="https://liuyuan-pal.github.io/lab.html">Intelligent Graphics Lab</a> at HKUST, advised by Prof. <a href="https://liuyuan-pal.github.io/">Yuan Liu</a>. Previously, I received my bachelor's and master's degrees from Tongji University, where I worked with Prof. <a href="https://www.embodiment.ai/">Guang Chen</a>.</p>
+<p>My research lies at the intersection of <strong>3D vision and generative modeling</strong>. I am interested in unified 3D generation and reconstruction, 3D-aware video generation, and world models.</p>
+<div class="contact-links"><a href="mailto:{{ site.author.email }}">Email</a><a href="https://github.com/weiyixue999">GitHub</a><a href="https://huggingface.co/WEIYIXUE">Hugging Face</a></div>
+</div>
+<figure class="portrait"><img src="{{ '/images/2.jpg' | relative_url }}" alt="Weiyi Xue" width="280" height="330" fetchpriority="high"><figcaption>Hong Kong · HKUST</figcaption></figure>
+</section>
 
-## 💫About Me
+<section id="research" class="section" aria-labelledby="research-title">
+<div class="section-heading"><h2 id="research-title">Selected research</h2><span>Reconstructing and generating the 3D world</span></div>
+<article class="featured-project">
+<a class="featured-image" href="https://weiyixue999.github.io/4K4World.github.io/" aria-label="Explore the 4K4World project"><img src="{{ '/assets/images/research/4k4world.webp' | relative_url }}" alt="4K4World reconstruction details and benchmark comparisons" width="900" height="600"></a>
+<div class="featured-copy"><p class="eyebrow">LATEST PROJECT · 2026</p><h3><a href="https://weiyixue999.github.io/4K4World.github.io/">4K4World</a></h3><p class="project-subtitle">Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution</p><p>From sparse photographs to a detailed 3D scene: 4K input and novel-view rendering, with core feed-forward reconstruction in approximately two seconds.</p><p class="authors"><strong>Weiyi Xue</strong>, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yuluo Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu</p><div class="paper-links"><a class="primary-link" href="https://weiyixue999.github.io/4K4World.github.io/">Project</a><a href="https://weiyixue999.github.io/4K4World.github.io/4k4world.pdf">Paper</a><a href="https://github.com/weiyixue999/4K4World">Code</a><a href="https://huggingface.co/spaces/WEIYIXUE/4K4World">Demo</a><a href="https://huggingface.co/WEIYIXUE/4K4World">Weights</a></div></div>
+</article>
+<div class="publication-list">
+<article class="publication"><a class="paper-image" href="https://arxiv.org/abs/2407.05597" aria-label="Read GeoNLF"><img src="{{ '/assets/images/research/geonlf.png' | relative_url }}" alt="GeoNLF geometry-guided neural LiDAR reconstruction framework" width="640" height="400" loading="lazy"></a><div><p class="venue">NeurIPS 2024</p><h3>GeoNLF: Geometry-Guided Pose-Free Neural LiDAR Fields</h3><p class="authors"><strong>Weiyi Xue</strong>, Zehan Zheng, Fan Lu, Haiyun Wei, Guang Chen, Changjun Jiang</p><p>Geometry-guided pose estimation and neural reconstruction for LiDAR novel-view synthesis without known input poses.</p><div class="paper-links"><a href="https://arxiv.org/abs/2407.05597">Paper</a><a href="https://github.com/ispc-lab/GeoNLF">Code</a><a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202024/93231.png?t=1733402073.7734404">Poster</a></div></div></article>
+<article class="publication"><a class="paper-image" href="https://arxiv.org/abs/2404.02742" aria-label="Read LiDAR4D"><img src="{{ '/assets/images/research/lidar4d.png' | relative_url }}" alt="LiDAR4D dynamic scene reconstruction and novel-view LiDAR synthesis" width="640" height="400" loading="lazy"></a><div><p class="venue">CVPR 2024</p><h3>LiDAR4D: Dynamic Neural Fields for Novel Space-Time View LiDAR Synthesis</h3><p class="authors">Zehan Zheng, Fan Lu, <strong>Weiyi Xue</strong>, Guang Chen, Changjun Jiang</p><p>A differentiable LiDAR-only framework for reconstructing dynamic driving scenes and synthesizing novel space-time LiDAR views.</p><div class="paper-links"><a href="https://arxiv.org/abs/2404.02742">Paper</a><a href="https://github.com/ispc-lab/LiDAR4D">Code</a><a href="https://drive.google.com/file/d/13cf0rSjCjGRyBsYOcQSa6Qf1Oe1a5QCy/view?usp=sharing">Poster</a><a href="https://drive.google.com/file/d/1Q6yTVGoBf_nfWR4rW9RcSGlxRMufmSXc/view?usp=sharing">Slides</a></div></div></article>
+<article class="publication"><a class="paper-image" href="https://openaccess.thecvf.com/content/WACV2024/papers/Xue_HDMNet_A_Hierarchical_Matching_Network_With_Double_Attention_for_Large-Scale_WACV_2024_paper.pdf" aria-label="Read HDMNet"><img src="{{ '/assets/images/research/hdmnet.png' | relative_url }}" alt="HDMNet hierarchical matching framework for outdoor point cloud registration" width="640" height="400" loading="lazy"></a><div><p class="venue">WACV 2024</p><h3>HDMNet: A Hierarchical Matching Network With Double Attention for Large-Scale Outdoor LiDAR Point Cloud Registration</h3><p class="authors"><strong>Weiyi Xue</strong>, Fan Lu, Guang Chen</p><p>Hierarchical matching with double attention for robust large-scale outdoor point cloud registration.</p><div class="paper-links"><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Xue_HDMNet_A_Hierarchical_Matching_Network_With_Double_Attention_for_Large-Scale_WACV_2024_paper.pdf">Paper</a></div></div></article>
+</div>
+</section>
 
-I am currently a first year PhD student at [IGL Lab](https://github.com/IGL-HKUST) at Hong Kong University of Science and Technology and advised by Prof. [Yuan Liu](https://liuyuan-pal.github.io). Before this, I obtained the bachelor and Master’s degree at Tongji University, [GEAI Lab](https://www.embodiment.ai/) of [Tongji University](https://www.tongji.edu.cn/) and advised by Prof. Guang Chen.
+<section id="news" class="section" aria-labelledby="news-title"><div class="section-heading"><h2 id="news-title">News</h2></div>
+<ul class="news-list"><li><time>Dec 2026</time><span><a href="https://weiyixue999.github.io/4K4World.github.io/">4K4World</a> is available with open code, model weights, and an online demo.</span></li><li><time>Fall 2026</time><span>Joined the Intelligent Graphics Lab at HKUST as a PhD student.</span></li><li><time>Jun 2026</time><span>Graduated with a master's degree from Tongji University.</span></li><li><time>Feb 2026</time><span>One paper accepted to <strong>CVPR 2026</strong>.</span></li><li><time>Jan 2026</time><span>One paper accepted to <strong>ICLR 2026</strong>.</span></li></ul>
+<details class="earlier-news"><summary>Earlier updates</summary><ul class="news-list"><li><time>Sep 2025</time><span>One paper accepted to <strong>NeurIPS 2025</strong>.</span></li><li><time>May 2025</time><span>Started an internship with the Machine Learning Group at DJI, Shenzhen.</span></li><li><time>Sep 2024</time><span>A paper on pose-free reconstruction accepted to <strong>NeurIPS 2024</strong>.</span></li><li><time>Feb 2024</time><span>A paper on dynamic scene reconstruction accepted to <strong>CVPR 2024</strong>.</span></li><li><time>Oct 2023</time><span>A paper on point cloud registration accepted to <strong>WACV 2024</strong>.</span></li><li><time>Jun 2023</time><span>Graduated with a bachelor's degree from Tongji University.</span></li></ul></details>
+</section>
 
-My research centers on exploring the intersection of generative modeling and 3D vision, with a particular emphasis on problems such as Unified 3D Generation and Reconstruction and 3D-aware video generation. Looking further ahead, I am deeply interested in the broader potential of world models and generative models, both from theoretical perspectives and in terms of their practical applications.
-&nbsp;
+<section id="experience" class="section" aria-labelledby="experience-title"><div class="section-heading"><h2 id="experience-title">Research experience</h2></div>
+<div class="experience-list"><article><div><h3>Machine Learning Group · DJI</h3><p>Research Intern</p></div><p class="date">Apr 2025 – Present</p><p class="experience-detail">Multimodal large language models and 3D/4D Gaussian Splatting.</p></article><article><div><h3>Generalist Embodied AI Lab · Tongji University</h3><p>Research Assistant · Advisor: Prof. Guang Chen</p></div><p class="date">Jul 2023 – Present</p><p class="experience-detail">3D/4D reconstruction and diffusion models.</p></article><article><div><h3>Integrated Positioning Lab · Tongji University</h3><p>Research Assistant · Advisor: Prof. Lu Xiong</p></div><p class="date">Jul 2023 – Present</p><p class="experience-detail">SLAM and point cloud processing.</p></article></div>
+</section>
 
-
-## 🔥News    
-**[2026/06]**  Graduated with a Master's degree from Tongji University, Shanghai, China.        
-**[2026/02]**  🎉 One paper accepted to **CVPR 2026**.   
-**[2026/01]**  🎉 One paper accepted to **ICLR 2026**.     
-**[2025/09]**  🎉 One paper accepted to **NeurIPS 2025**.   
-**[2025/05]**  Started an internship at **DJI**, machine learning group, Shenzhen, China.    
-**[2024/09]**  🎉 One paper on pose-free reconstruction accepted to **NeurIPS 2024**.   
-**[2024/02]**  🎉 One paper on dynamic scene reconstruction accepted to **CVPR 2024**.     
-**[2023/10]**  🎉 One paper on point cloud registration accepted to **WACV 2024**.     
-**[2023/06]**  Graduated with a Bachelor's degree from Tongji University, Shanghai, China.    
- 
-&nbsp;
-
-## 📝Publications 
-
-<table style="border: none; border-collapse: collapse;">
-  
-<tr style="border-collapse: separate; border-spacing:none;">
-  <td style="border-collapse: collapse; border: none;">
-    <img src="https://raw.githubusercontent.com/weiyixue999/weiyixue.github.io/refs/heads/master/_pages/geonlf.png" width="600" />
-  </td>
-  <td style="border-collapse: collapse; border: none;">     
-    "<i>GeoNLF: Geometry guided Pose-Free Neural LiDAR Fields</i>"<br>   
-    <b>Weiyi Xue</b>, Zehan Zheng, Fan Lu, Haiyun Wei, Guang Chen†, Changjun Jiang.<br>
-    <b> NeurIPS 2024</b>
-      <a href="https://arxiv.org/abs/2407.05597">Arxiv</a>
-      <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202024/93231.png?t=1733402073.7734404">Poster</a>
-      <a href="https://github.com/ispc-lab/GeoNLF">Code</a>
-    <br>
-We explore the geometric insights of point clouds, which provide explicit registration priors for reconstruction. Based on this, we propose Geometry guided Neural LiDAR Fields(GeoNLF), a hybrid framework performing alternately global neural reconstruction and pure geometric pose optimization. 
-  </td>
-</tr>
-
-
-<tr style="border-collapse: separate; border-spacing:none;">
-  <td style="border-collapse: collapse; border: none;">
-    <img src="https://raw.githubusercontent.com/weiyixue999/weiyixue.github.io/refs/heads/master/_pages/lidar4d.png" width="600" />
-  </td>
-  <td style="border-collapse: collapse; border: none;">     
-    "<i>LiDAR4D: Dynamic Neural Fields for Novel Space-time View LiDAR Synthesis</i>"<br>   
-    Zehan Zheng, Fan Lu, <b>Weiyi Xue</b>, Guang Chen†, Changjun Jiang.<br>
-    <b> CVPR 2024</b>
-      <a href="https://arxiv.org/abs/2404.02742">Arxiv</a>
-      <a href="https://drive.google.com/file/d/13cf0rSjCjGRyBsYOcQSa6Qf1Oe1a5QCy/view?usp=sharing">Poster</a>
-      <a href="https://github.com/ispc-lab/LiDAR4D">Code</a>
-      <a href="https://drive.google.com/file/d/1Q6yTVGoBf_nfWR4rW9RcSGlxRMufmSXc/view?usp=sharing">Slides</a>
-    <br>
-Differentiable LiDAR-only framework for novel space-time LiDAR view synthesis, which reconstructs dynamic driving scenarios and generates realistic LiDAR point clouds end-to-end. It also supports simulation in the dynamic scene.
-  </td>
-</tr>
-
-<tr style="border-collapse: separate; border-spacing:none;">
-  <td style="border-collapse: collapse; border: none;">
-    <img src="https://github.com/weiyixue999/weiyixue.github.io/blob/master/images/themes/hdmnet.png?raw=true" width="600" />
-  </td>
-  <td style="border-collapse: collapse; border: none;">     
-    "<i>HDMNet: AHierarchical Matching Network with Double Attention for Large-scale Outdoor LiDAR Point Cloud Registration</i>"<br>   
-    <b>Weiyi Xue</b>, Fan Lu, Guang Chen†.<br>
-    <b> WACV 2024</b>
-    <a href="https://openaccess.thecvf.com/content/WACV2024/papers/Xue_HDMNet_A_Hierarchical_Matching_Network_With_Double_Attention_for_Large-Scale_WACV_2024_paper.pdf">Paper</a>
-    <br>
-We proposed a feature consistency enhanced double-soft matching network for large-scale outdoor scene point cloud registration, achieving two-stage matching with high flexibility while enlarging the receptive field in
-a patch-to-patch manner.
-  </td>
-</tr>
-
-</table>
-
-
-
-## 💻Research Experience 
-- July 2023 - Present  
-  **Research Assistant** - **Generalist Embodied AI Lab ([GEAI Lab](https://www.embodiment.ai/)), Tongji University**  
-  Advisor: Prof. Guang Chen         
-  Research included: 3D/4D reconstruction, Diffusion Models
-
-- April 2025 - Present  
-  **Research Intern** - **Machine Learning Group, DJI**    
-  Research included: MLLMs, 3D/4DGS
-
-- July 2023 - Present  
-  **Research Assistant** - **Integrated Positioning Lab ([IPLab](https://github.com/TJ-IPLab/)), Tongji University**  
-  Advisor: Prof. Lu Xiong         
-  Research included: SLAM, Point Cloud
-  
-&nbsp;
-
-## 🛠️Engineering Experience
-- 2019 - 2020  
-  **National-level Undergraduate Innovation Training Program**     
-  Team leader    
-  Self-adjusting Rearview Mirror Based on Human Eye Key Point Recognition, and successfully finalized and concluded the project.
-  The Bronze Award in the ”Challenge Cup” National Undergraduate Extracurricular Academic Science and Technology Works Competition.
-
-&nbsp;   
-
-## 🏆Honors and Awards
-- Scholar award of NeurIPS, 2025     
-- Outstanding Student of Tongji University, 2021
-- First Prize of Tongji University Scholarship (Top 5%), 2021
-- Silver Award in the China International College Students’ Innovation Competition, 2020
-- The Bronze Award in the ”Challenge Cup” National Undergraduate Extracurricular Academic Science and Technology Works Competition, 2020  
-
-&nbsp;  
+<section class="section" aria-labelledby="honors-title"><div class="section-heading"><h2 id="honors-title">Honors &amp; awards</h2></div><ul class="honors"><li><span>2025</span>NeurIPS Scholar Award</li><li><span>2021</span>Outstanding Student, Tongji University</li><li><span>2021</span>First Prize of Tongji University Scholarship · Top 5%</li><li><span>2020</span>Silver Award, China International College Students’ Innovation Competition</li><li><span>2020</span>Bronze Award, “Challenge Cup” National Undergraduate Extracurricular Academic Science and Technology Works Competition</li></ul>
+<details class="engineering"><summary>Engineering project</summary><p><strong>National-level Undergraduate Innovation Training Program · 2019–2020</strong></p><p>Led the development of a self-adjusting rearview mirror based on human eye key-point recognition. The project received a Bronze Award in the “Challenge Cup” competition.</p></details>
+</section>
