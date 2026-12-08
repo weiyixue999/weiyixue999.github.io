@@ -1,0 +1,9 @@
+{% if site.homepage_likes.endpoint and site.homepage_likes.endpoint != '' %}
+<div class="homepage-like" data-homepage-like data-endpoint="{{ site.homepage_likes.endpoint | escape }}">
+  <button class="homepage-like__button" type="button" aria-pressed="false" aria-label="Like this homepage" disabled>
+    <svg class="homepage-like__heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+    <span data-like-label>Like</span><span class="homepage-like__count" data-like-count aria-hidden="true">—</span>
+  </button>
+  <span class="homepage-like__status" data-like-status role="status" aria-live="polite">Loading likes…</span>
+</div>
+{% endif %}

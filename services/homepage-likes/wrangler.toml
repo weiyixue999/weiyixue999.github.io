@@ -1,0 +1,19 @@
+name = "weiyi-homepage-likes"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-08"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://weiyixue999.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "homepage-likes"
+# Replace with the ID returned by `npx wrangler d1 create homepage-likes`.
+database_id = "271ee4e0-1177-43cb-a3c7-45ced101a1a8"
+migrations_dir = "migrations"
+
+[[ratelimits]]
+name = "WRITE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }

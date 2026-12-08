@@ -16,6 +16,7 @@ redirect_from:
 <p>I am a first-year PhD student in the <a href="https://liuyuan-pal.github.io/lab.html">Intelligent Graphics Lab</a> at HKUST, advised by Prof. <a href="https://liuyuan-pal.github.io/">Yuan Liu</a>. Previously, I received my bachelor's and master's degrees from Tongji University, where I worked with Prof. <a href="https://www.embodiment.ai/">Guang Chen</a>.</p>
 <p>My research lies at the intersection of <strong>3D vision and generative modeling</strong>. I am interested in unified 3D generation and reconstruction, 3D-aware video generation, and world models.</p>
 <div class="contact-links"><a href="mailto:{{ site.author.email }}">Email</a><a href="https://github.com/weiyixue999">GitHub</a><a href="https://huggingface.co/WEIYIXUE">Hugging Face</a></div>
+{% include homepage-like.html %}
 </div>
 <figure class="portrait"><img src="{{ '/images/2.jpg' | relative_url }}" alt="Weiyi Xue" width="348" height="412" fetchpriority="high"><figcaption>Shot @ Shangri-La, Yunnan</figcaption></figure>
 </section>

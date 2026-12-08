@@ -158,6 +158,7 @@ include:
   - _pages
   - files
 exclude:
+  - services
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -350,3 +351,7 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# Set to your deployed Worker URL followed by /api/likes to enable the shared button.
+homepage_likes:
+  endpoint: "https://weiyi-homepage-likes.weiyi-homepage-likes.workers.dev/api/likes"

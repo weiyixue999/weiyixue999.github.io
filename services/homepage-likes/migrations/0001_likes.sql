@@ -1,0 +1,4 @@
+CREATE TABLE homepage_likes (
+  visitor_hash TEXT PRIMARY KEY NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

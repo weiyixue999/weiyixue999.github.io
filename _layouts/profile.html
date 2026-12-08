@@ -20,5 +20,8 @@
 <header class="site-header"><nav class="navigation wrap" aria-label="Main navigation"><a class="wordmark" href="{{ '/' | relative_url }}">Weiyi Xue<span> / Research</span></a><div class="nav-links"><a href="#research">Research</a><a href="#news">News</a><a href="#experience">Experience</a><a href="mailto:{{ site.author.email }}">Contact</a></div></nav></header>
 <main id="main" class="wrap">{{ content }}</main>
 <footer class="wrap site-footer"><span>© {{ site.time | date: '%Y' }} Weiyi Xue</span><span>3D vision · Generative modeling</span></footer>
+{% if site.homepage_likes.endpoint and site.homepage_likes.endpoint != '' %}
+<script src="{{ '/assets/js/homepage-like.js' | relative_url }}" defer></script>
+{% endif %}
 </body>
 </html>

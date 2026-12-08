@@ -11,3 +11,10 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+# Local Worker runtime / account configuration
+services/**/node_modules/
+services/**/.wrangler/
+services/**/.dev.vars
+
+# Keep the standalone like service reproducible.
+!services/homepage-likes/package-lock.json

@@ -1,0 +1,16 @@
+{
+  "name": "weiyi-homepage-likes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --experimental-sqlite --test test/*.test.mjs",
+    "db:local": "wrangler d1 migrations apply homepage-likes --local",
+    "db:remote": "wrangler d1 migrations apply homepage-likes --remote"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "wrangler": "4.171.1"
+  }
+}
